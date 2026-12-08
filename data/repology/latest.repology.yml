@@ -148,6 +148,18 @@
     - koral@mailoo.org
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: yewtube
+  visiblename: yewtube
+  version: 2.13.1
+  origversion: null
+  status: newest
+  summary: Terminal based YouTube player and downloader, forked from mps-youtube
+  maintainers:
+    - fgaz@fgaz.me
+    - koral@mailoo.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: yewtube
   visiblename: yewtube
