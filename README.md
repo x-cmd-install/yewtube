@@ -47,12 +47,12 @@ Total: **7,188** lines of code across **86** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 3 | 1 | 2 | 0 |
-| 360d | 2025-12-21 | 1 | 0 | 7 | 4 | 12 | 4 |
-| last720d | 2024-12-26 | 1 | 4 | 7 | 18 | 18 | 10 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 0 | 0 | 3 | 1 | 2 | 0 |
+| 360d | 2025-12-22 | 1 | 0 | 7 | 4 | 12 | 4 |
+| last720d | 2024-12-27 | 1 | 4 | 7 | 18 | 18 | 10 |
 
 ## Release assets
 
@@ -60,6 +60,16 @@ Total: **7,188** lines of code across **86** files in the top 5 languages.
 |-------|-----:|--------|
 | [yewtube-2.13.1-py3-none-any.whl](https://github.com/mps-youtube/yewtube/releases/download/v2.13.1/yewtube-2.13.1-py3-none-any.whl) | 115.5 KiB | `other` |
 | [yewtube-2.13.1.tar.gz](https://github.com/mps-youtube/yewtube/releases/download/v2.13.1/yewtube-2.13.1.tar.gz) | 106.5 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/yewtube). **7** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.13.1` | ✅ latest |
+| Nix unstable | `2.13.1` | ✅ latest |
+| Void | `2.12.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -70,4 +80,4 @@ Install metadata for yewtube lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:34:50Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:50:02Z._
