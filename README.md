@@ -37,7 +37,7 @@ Total: **7,188** lines of code across **86** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,824 · **Forks**: 672 · **Open issues**: 1,051 · **Contributors**: 97
+- **Stars**: 8,825 · **Forks**: 672 · **Open issues**: 1,051 · **Contributors**: 97
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **7,188** lines of code across **86** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 3 | 1 | 1 | 0 |
-| 360d | 2025-12-30 | 1 | 0 | 7 | 4 | 12 | 4 |
-| last720d | 2025-01-04 | 1 | 4 | 7 | 18 | 18 | 10 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 3 | 1 | 1 | 0 |
+| 360d | 2025-12-31 | 1 | 0 | 7 | 4 | 12 | 4 |
+| last720d | 2025-01-05 | 1 | 2 | 7 | 18 | 18 | 10 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for yewtube lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:28:13Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:14:42Z._
