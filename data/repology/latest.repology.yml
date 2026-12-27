@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: yewtube
+  visiblename: yewtube
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal based YouTube player and downloader
 - repo: aur
   srcname: yewtube
   binname: yewtube
@@ -40,13 +47,6 @@
   version: 2.13.1
   origversion: null
   status: newest
-  summary: Terminal based YouTube player and downloader
-- repo: homebrew
-  srcname: yewtube
-  visiblename: yewtube
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Terminal based YouTube player and downloader
 - repo: liguros_stable
   srcname: media-sound/yewtube
@@ -186,19 +186,42 @@
     - GPL-3.0-or-later
   categories:
     - multimedia.audio
-- repo: void_x86_64
-  subrepo: x86_64
+- repo: vaur
   srcname: yewtube
   binname: yewtube
   visiblename: yewtube
-  version: 2.12.0
-  origversion: 2.12.0_3
-  status: outdated
-  summary: Terminal based YouTube player and downloader
+  version: 2.13.1
+  origversion: 2.13.1-1
+  status: newest
+  summary: Terminal-based YouTube player and downloader
   maintainers:
-    - pangolin@vivaldi.net
+    - tecnotercio@aur
   licenses:
-    - GPL-3.0-or-later
+    - GPL3
+- repo: vaur
+  srcname: yewtube-bin
+  binname: yewtube-bin
+  visiblename: yewtube-bin
+  version: 2.13.1
+  origversion: 2.13.1-1
+  status: newest
+  summary: Terminal-based YouTube player and downloader
+  maintainers:
+    - noureddinex@aur
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: yewtube-git
+  binname: yewtube-git
+  visiblename: yewtube-git
+  version: 2.12.1.r1.g81f7a65
+  origversion: 2.12.1.r1.g81f7a65-1
+  status: rolling
+  summary: Terminal based YouTube player and downloader. No Youtube API key required.
+  maintainers:
+    - yar@aur
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: yewtube
@@ -208,6 +231,19 @@
   origversion: 2.12.0_3
   status: outdated
   summary: Terminal based YouTube player and downloader (transitional dummy package)
+  maintainers:
+    - pangolin@vivaldi.net
+  licenses:
+    - GPL-3.0-or-later
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: yewtube
+  binname: yewtube
+  visiblename: yewtube
+  version: 2.12.0
+  origversion: 2.12.0_3
+  status: outdated
+  summary: Terminal based YouTube player and downloader
   maintainers:
     - pangolin@vivaldi.net
   licenses:
