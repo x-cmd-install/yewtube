@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 118314,
       "digest": "sha256:8cb050bfcaccdd58bc056fa90e6b0c8bebbcd8e06fd03b98820a385942ea6940",
-      "download_count": 917,
+      "download_count": 923,
       "created_at": "2026-03-04T18:56:35Z",
       "updated_at": "2026-03-04T18:56:37Z",
       "browser_download_url": "https://github.com/mps-youtube/yewtube/releases/download/v2.13.1/yewtube-2.13.1-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109034,
       "digest": "sha256:5e173433c5db16a7d2ff0ec0cb1201ebb50fa9997fcae272c14956610375257f",
-      "download_count": 427,
+      "download_count": 433,
       "created_at": "2026-03-04T18:56:37Z",
       "updated_at": "2026-03-04T18:56:38Z",
       "browser_download_url": "https://github.com/mps-youtube/yewtube/releases/download/v2.13.1/yewtube-2.13.1.tar.gz"
@@ -114,8 +114,8 @@
   "body": "## v2.13.1 (2026-03-04)\r\n\r\n---\r\n\r\n**Detailed Changes**: [v2.13.0...v2.13.1](https://github.com/mps-youtube/yewtube/compare/v2.13.0...v2.13.1)\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/mps-youtube/yewtube/releases/293119658/reactions",
-    "total_count": 3,
-    "+1": 0,
+    "total_count": 4,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
